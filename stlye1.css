@@ -1,0 +1,55 @@
+* { 
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+.header {
+    display: flex;
+    justify-content: space-between; /* ซ้าย-ขวา */
+    align-items: center;
+    padding: 15px 30px;
+}
+     /* logout */
+.logout {
+    padding: 8px 16px;
+    border-radius: 6px;
+    border: none;
+    
+}
+
+.image-wrapper {
+    display: flex;
+    justify-content: center;
+    margin-top: 40px;
+}
+
+.center-img {
+    width: 400px;        /* ย่อขนาด */
+    max-width: 90%;
+    height: auto;
+
+}
+
+.welcome {
+    text-align: center;
+    margin-top: 20px;
+    width: 100%;
+  
+}
+.web-title {
+    margin-top: 30px;
+    box-shadow: 0px 2px 4px rgba(0, 0, 0, 0.1);
+    background-color: #e91e1e;
+    padding: 10px   
+}
+
+.credit {
+     position: fixed;
+    bottom: 15px;
+    right: 20px;
+    font-size: 13px;
+    color: #aaa;
+    opacity: 0.8;
+    z-index: 999;
+}

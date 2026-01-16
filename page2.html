@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>main.datakinverymuch.</title>
+   <link rel="stylesheet" href="stlye1.css">
+
+<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">>
+</head>
+
+<body>
+   <!-- strat logo/logout -->
+<header class="header">
+ <div class="logo"></div>
+    <form onsubmit="logout(event)">   
+    <button class="logout">Logout</button>
+    </form>
+</div>
+</header>
+        <!-- end logo/logout -->
+
+ <div class="image-wrapper" data-aos="fade-down" >
+    <img src="https://www.atfx.com/wp-content/uploads/2024/06/2-Bullish-Engulfing-1-1024x529.webp"
+     class="center-img">
+         
+</div>
+                <!-- welcomestart -->
+  <div>        
+    <section class="welcome" data-aos="fade-right" data-aos-delay="400">
+    <h1 class="web-tiitle">Welcome </h1>
+    </section>
+  </div>
+                               <!-- footer -->
+    <footer class="credit" data-aos="fade-left" data-aos-offset="0" data-aos-delay="900" data-aos-once="true">dev. by (kin) </footer>
+
+
+
+<script>
+    function logout(event) {
+        event.preventDefault();
+        window.location.href = "login.html";
+    }
+</script>
+
+
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+<script>
+  AOS.init();
+</script>
+
+</body>
+
+
+</html>

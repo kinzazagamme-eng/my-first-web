@@ -1,0 +1,89 @@
+* {
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #fffdfd;
+    background-image:url("https://i.pinimg.com/originals/02/3d/81/023d81bed1aada861567d2e68b1cfdb8.jpg")
+}
+
+/* 3. กล่อง register */
+#registerForm {
+  width: 100%;
+  max-width: 380px;
+  padding: 30px;
+background: rgba(120, 90, 140, 0.85);
+backdrop-filter: blur(6px);
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(252, 255, 255, 0.15);
+ background: linear-gradient(to right, #695379, #695379);
+}
+
+/* 4. หัวข้อ */
+#registerForm h1 {
+  text-align: center;
+  margin-bottom: 20px;
+  text-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+  background-color: #695379;
+}
+
+/* 5. ช่อง input */
+#registerForm input {
+  width: 100%;
+  margin-bottom: 15px;
+  padding: 10px;
+
+  /* ลองเล่นค่าเอง */
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  background: #fff;
+}
+
+/* 6. ปุ่ม */
+#registerForm button {
+  margin-top: 10px;
+  background-color: #3e3d3f;
+  color: #ffffff;
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  text-shadow: 0px 4px 4px rgba(253, 243, 243, 0.295);
+  backdrop-filter: blur(6px);
+
+}
+
+/* 7. ข้อความล่าง */
+#registerForm p {
+  margin-top: 15px;
+  text-align: center;
+  color: #080808;
+  text-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+  background-color: #695379;
+  
+}
+
+.credit {
+  position: absolute;
+  display: block;
+  bottom: 10px;
+  color: #181515;
+  font-size: 12px;
+  text-align: center;
+  width: 100%;
+  box-shadow: #ffffff;
+}
+
+#registerForm p a {
+  color: #5aaacfa1;
+  text-shadow: 0px 4px 4px rgba(182, 26, 202, 0.25);
+  background-color: #695379;
+  backdrop-filter: blur(6px);
+  text-decoration: none;
+  font-weight: bold;
+}

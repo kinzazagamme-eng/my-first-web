@@ -1,0 +1,100 @@
+* { 
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-image: url("https://media.triumphmotorcycles.co.uk/image/upload/w_1920,c_scale/f_auto/q_auto:eco/sitecoremedialibrary/media-library/images/central%20marketing%20team/dealer-search/dealer-locator-bg-image-1920x1080.jpg?bc=black&h=1920&mh=768&mw=1920&w=768");
+  background-size: cover;      /* เต็มจอ */
+  background-position: center; /* กึ่งกลาง */
+  background-repeat: no-repeat;
+  
+}
+
+.login-box {
+  width: 100%;
+  max-width: 360px;
+  background: #fffcfc;
+  color: #242323;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(1, 242, 250, 0.15);
+  overflow: hidden;
+}
+
+.login-title {
+  text-align: center;
+  margin-bottom: 25px;
+  font-weight: bold;
+  box-shadow: 0 10px 30px rgba(12, 10, 10, 0.15);
+}
+
+.input-box {
+  margin-bottom: 20px;
+}
+
+.input-box i {
+  display: block;
+  margin-bottom: 6px;
+  color: #141212;
+}
+
+.input-box input {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  outline: none;
+  font-size: 14px;
+  
+}
+
+.input-box input:focus {
+  border-color: #000000;
+  box-shadow: 0 0 0 2px rgba(228, 230, 233, 0.2);
+}
+
+.button {
+  margin-bottom: 15px;
+}
+
+/* กล่องลิงก์ใต้ปุ่ม */
+.form-links {
+  text-align: center;
+}
+
+/* forgot / register */
+.forgot-password,
+.register-link {
+  display: block;
+  font-size: 14px;
+  color: #0f0d0d;
+  margin: 5px 0;
+  text-decoration: none;
+}
+
+/* hover */
+.register-link:hover,
+.forgot-password:hover {
+  color: #d90ae0;
+  text-decoration: underline;
+}
+
+.credit {
+  position: absolute;
+  display: block;
+  bottom: 10px;
+  color: #646262;
+  font-size: 12px;
+  text-align: center;
+  width: 100%;
+  box-shadow: #ffffff;
+}
+

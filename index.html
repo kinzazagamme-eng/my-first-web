@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>www.datakinverymuch</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="stylesheet" href="login.js">
+ <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">>
+ <link href="
+https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css
+" rel="stylesheet">
+</head>
+<body>
+             <!-- headder web -->
+    <link rel="stylesheet" href="stlye.css">
+    <body>
+          <!-- form login -->
+        <div class="login-box" data-aos="fade-down">
+       <form onsubmit="login(event)">        
+            <h1 class="login-title ">Login</h1>
+            <div class="input-box">
+           <i class="fa-solid fa-user"></i> <br>
+            <input type="text" id="username" placeholder="Username"required> 
+            </div>
+            <div class="input-box">
+              <i class="fa-solid fa-lock icon"></i> <br>
+            <input type="password" id="password" placeholder="Password"required>
+            </div>
+             <button type="submit" class="btn btn-primary w-100">Enter</button>
+               
+              <div class="form-link">
+             
+           <p class="forgot-password"></p>
+            <a href="register.html" class="register-link">Don't have an account?</a>
+            </div>
+
+         </form>
+
+    </div>
+                <!-- end form -->
+           
+           <!-- footer -->
+        <div class="credit" data-aos="fade-left" data-aos-offset="0" data-aos-delay="400" data-aos-once="true">dev. by (kin)</div>
+          
+               <!-- end footer -->
+<script> 
+//   ฟังก์ชันสำหรับการเข้าสู่ระบบ
+console.log("login.js loaded");
+
+function login(event) {
+  event.preventDefault();
+  console.log("submit works");
+
+  const usernameInput = document.getElementById("username").value;
+  const passwordInput = document.getElementById("password").value;
+
+  const user = JSON.parse(localStorage.getItem("user"));
+
+  if (!user) {
+    alert("ยังไม่มีบัญชี กรุณาสมัครก่อน");
+    return;
+  }
+
+  if (
+    usernameInput === user.username &&
+    passwordInput === user.password
+  ) {
+    alert("เข้าสู่ระบบสำเร็จ");
+    window.location.href = "page2.html";
+  } else {
+    alert("Username หรือ Password ไม่ถูกต้อง");
+  }
+}
+
+
+</script>
+
+ <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+<script>
+  AOS.init();
+</script>
+
+
+<script src="
+https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js
+"></script>
+
+
+</body>
+</html>
